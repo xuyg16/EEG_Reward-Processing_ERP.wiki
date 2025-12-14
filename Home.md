@@ -46,10 +46,10 @@ def plot_eeg_compare(times, unproc, proc, ch_names,
     axes[-1].set_xlabel("Time (s)")
     return fig, axes
 
-# 用法示例：
-# times = ...
-# unproc = ...  # shape (n_channels, n_times)
-# proc = ...
-# ch_names = ["Fp1","F3",...]
-# fig, axes = plot_eeg_compare(times, unproc, proc, ch_names, offset_step=40.0)
-# plt.show()
+用法示例：
+times = ...
+unproc = ...  # shape (n_channels, n_times)
+proc = ...
+ch_names = ["Fp1","F3",...]
+fig, axes = plot_eeg_compare(times, unproc, proc, ch_names, offset_step=40.0)
+plt.show()
