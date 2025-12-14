@@ -10,18 +10,19 @@ For the main ERP analysis, we quantified the FRN/RewP as a peak-to-peak amplitud
 
 
 
+
 import numpy as np
 import matplotlib.pyplot as plt
 
 def plot_eeg_compare(times, unproc, proc, ch_names,
                      offset_step=50.0,  # 每个通道向上偏移多少(同你的数据单位，比如 µV)
                      lw=0.7):
-    """
+    
     times: (n_times,)
     unproc/proc: (n_channels, n_times)
     ch_names: list[str] length n_channels
     offset_step: 通道间垂直间距（单位同数据）
-    """
+    
     assert unproc.shape == proc.shape
     n_ch, n_t = unproc.shape
 
